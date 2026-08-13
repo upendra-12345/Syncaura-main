@@ -329,7 +329,7 @@ toast.success(t("attendance_marked_success", { date: attendanceDate }));
         <div className="flex w-full flex-3/5 md:flex-2/5 2xl:flex-1/5 items-center justify-center gap-2 ">
           <Link
             to="/my-attendance"
-            className="btn-hover px-4 py-2 bg-[#2461E6] dark:bg-[#73FBFD] text-white dark:text-black flex items-center gap-2 rounded-4xl font-semibold text-sm transition-transform active:scale-95 shadow-sm"
+            className="btn-hover px-4 py-2 bg-[#06B6D4] dark:bg-[#2DD3EE] text-white dark:text-black flex items-center gap-2 rounded-4xl font-semibold text-sm transition-transform active:scale-95 shadow-sm"
           >
             <UserCheck className="size-4" />
             <span>My Attendance</span>
